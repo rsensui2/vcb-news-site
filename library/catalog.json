@@ -1,7 +1,187 @@
 {
- "generated": "2026-11-10T08:20:40+09:00",
- "count": 172,
+ "generated": "2026-12-11T20:30:53+09:00",
+ "count": 193,
  "items": [
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "Nano Banana 3 が出ました。絵を「レイヤー」に分けて出せる画像生成AIです",
+   "date": "2026-12-11",
+   "url": "",
+   "tags": [],
+   "description": "Google が 12 月 8 日に、新しい画像生成AI「Nano Banana 3」を発表しました。Google は「これまでで最も高性能で精密な画像モデル」と説明しています。 ／ 添付: ryoko-layers-nano-banana-3.mp4",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "TEKION Slide Generator のWindows版（先行版）が v7.11.6 になりました",
+   "date": "2026-12-07",
+   "url": "",
+   "tags": [],
+   "description": "12月3日にMac版でお知らせした新しい「動くスライド」（0.35.1）が、Windows版でも使えるようになりました。添付は、新しい作り方で作った講義の動画です（約1分。12月3日のお知らせと同じものです）。 ／ 添付: motion-0.35-sample.mp4",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "Claude Codeの依頼履歴から繰り返し作業を見つけて自動化候補を出すループの作り方（全11枚）",
+   "date": "2026-12-07",
+   "url": "",
+   "tags": [],
+   "description": "受講企業のチャンネルで「ライブで話していた手作業発見ループを、手元のClaude Codeで実践したい」と質問をもらいました。第5回では講師の環境で毎晩回している結果をお見せしましたが、作り方そのものはお話ししていません。手作業を手で書き出す方法は、書くこと自体が新しい手作業に… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "ホームと案件のCLAUDE.mdが読まれる範囲・外し方・IDEでの確かめ方（全10枚）",
+   "date": "2026-12-07",
+   "url": "",
+   "tags": [],
+   "description": "受講企業のチャンネルで、同じ質問が言い方を変えて4回続きました。案件ごとのCLAUDE.mdとシステムフォルダのCLAUDE.mdの使い分け、両方読まれるのか、隠しフォルダの方を読まない設定はあるか、IDEで案件をワークスペースに指定したら隠しフォルダの方は読まれるのか、の4つ… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "チームでAIエージェントを揃えるなら、切る線は「人」ではなく「役割」だ（全22ページ）",
+   "date": "2026-12-06",
+   "url": "",
+   "tags": [],
+   "description": "「スキルは個人、記憶は共有」という仮説を自社の運用データで検証し、チームで共有するスキルと相手ごとに出し分ける記憶を解説しています。作中の15,396セッションは2026年6月1日から7月29日までの集計です。 ／ 添付: team-agent-role-split.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "【新機軸】声つき漫画動画を作ってみました",
+   "date": "2026-12-03",
+   "url": "",
+   "tags": [],
+   "description": "Fish Audio S3 Pro で声の表現力が飛躍的に向上したので、漫画風の動画を作成しました。 ／ 添付: atarashii_koe.mp4",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "Ryokoの声を、Fish Audioの新しい音声生成AI「S3 Pro」に載せ替えました",
+   "date": "2026-12-03",
+   "url": "",
+   "tags": [],
+   "description": "Fish Audioから、新しい音声生成AI「S3 Pro」が出ました。Ryokoの声もこれまでのS2.1 ProからS3 Proに載せ替えたので、同じ文を旧モデル→新モデルの順に読ませた比較動画を2本作りました。ぜひ音を出して、進化を体感してみてください。 ／ 添付: fish-s3pro-compare-normal.mp4、fish-s3pro-compare-emotion.mp4",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "ローカルで動く音声モデルが高品質になってきました！（泉水より）",
+   "date": "2026-12-01",
+   "url": "",
+   "tags": [],
+   "description": "見た目と声が全然違うので恐縮ですが、今日のVCBニュースを、ローカルの音声モデル「VoxCPM」に僕の声を学習させて解説させてみました。 ／ 添付: VCBニュース_亮介の声バージョン_2026-12-01.mp4",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "個人用と社内用のAIエージェントを同じサーバーに置いたときに筒抜けになる範囲と分け方（全10枚）",
+   "date": "2026-11-30",
+   "url": "",
+   "tags": [],
+   "description": "受講企業の講義で「社内向けに開いたエージェントに、何を読ませていいのか分からない」という相談がありました。1台のサーバーに、自分専用のエージェントと社内に開放したエージェントを同居させ、同じ Claude のアカウントで動かしている構成です。社内向けには「話していい範囲」を A… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "OrcaでClaude Codeを使い始めるときの表示切替・Worktree・覚えさせる場所・Botの置き場（全11枚）",
+   "date": "2026-11-30",
+   "url": "",
+   "tags": [],
+   "description": "講義で紹介した Orca（Claude Code や Codex を並べて動かす無料のデスクトップアプリ）について、同じ日に別々の受講生から同じような質問が出ました。黒い画面に文字が流れるだけでチャットにならない、Worktree は Orca と GitHub のどちらの機能… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "常駐AIエージェントに仕事を起票させ、人は採否と予算とやめる条件だけ決める分担の作り方（全11枚）",
+   "date": "2026-11-25",
+   "url": "",
+   "tags": [],
+   "description": "定例業務をAIエージェントに任せ終えると、多くの場合「次に何を頼めばいいか分からない」という壁に当たります。エージェントの性能が上がっても、何をやるかを考えるのが人ひとりの思いつきのままだと、任せられる仕事はそこで頭打ちになります。この資料は、講師が自社で常駐エージェントを回し… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "Claude Codeの承認をオートに任せる理由と鍵の置き場の守り方（全10枚）",
+   "date": "2026-11-23",
+   "url": "",
+   "tags": [],
+   "description": "AIに作業を頼むと「これを実行していいですか」と何度も聞かれ、1個ずつ読んで承認するのが安全だと説明されることがよくあります。講義でもそう教えるページを用意していましたが、講義の途中でそのページを使うのをやめました。英語のコマンドを読めないまま押し続ける承認は、人間が確かめたこ… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "社内でAIエージェントを使えない人が個人PCで仕組みを覚える手順とBoxの資料をAIに渡す組み方（全11枚）",
+   "date": "2026-11-23",
+   "url": "",
+   "tags": [],
+   "description": "会社によっては、Claude Code がまだ生成AIの利用ポリシーに入っておらず、研修の間だけ例外で触れている、という状況があります。社内で使えるのは Microsoft の Copilot だけ、ファイルは Box に集めるルール、という会社もあります。その状態で「自分のP… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "TEKION Slide Generator の「動くスライド」が新しくなりました（Mac版 v7.11.6・動くスライド 0.35.1）",
+   "date": "2026-11-18",
+   "url": "",
+   "tags": [],
+   "description": "メリハリのあるスライドを作れるようになりました。決めの一言だけを大きく見せる1枚と、絵で説明する1枚が入ります。添付は、新しい作り方で作った講義の動画です（約1分）。 ／ 添付: motion-0.35-sample.mp4",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "深夜のMotion Slides試作の様子を動画でお届けします。",
+   "date": "2026-11-18",
+   "url": "",
+   "tags": [],
+   "description": "動きのあるスライドの試作を、約4分半の動画にまとめています。ぜひご覧ください！ ／ 添付: motion-slides-prototype.mp4",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "【受講生・卒業生の皆さんへ】常駐型エージェントの最新解説資料と、セミナーのご案内",
+   "date": "2026-11-17",
+   "url": "",
+   "tags": [],
+   "description": "皆さん、こんにちは。泉水です。 ／ 添付: agent-taizen.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "管理部門に非エンジニアのClaude Code利用を詰められたときの進め方と申請の言い方（全10枚）",
+   "date": "2026-11-16",
+   "url": "",
+   "tags": [],
+   "description": "研修で Claude Code を使い始めた方が、社内の管理部門やグループ本体のシステム部門に呼ばれて「プログラムも書けないのに Claude Code？」「開発のお作法を知っていますか？」と詰められることがあります。会社で許可されたAIが1つだけで、それ以外は使えないという声… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "寝ている間のAIに任せる仕事の選び方と、止まったときに気づく仕組み（全11枚）",
+   "date": "2026-11-16",
+   "url": "",
+   "tags": [],
+   "description": "個別回で「夜中はパソコンが全く動いていない。寝ている間に働いてもらう形を作りたい」という相談が出ました。自社のエージェントを常駐させる前に決めておきたいのは、夜に何を任せるかと、止まったときにどう気づくかです。講師の AI 秘書が実際に回している定時ジョブを数えた結果をもとに、… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
   {
    "type": "note",
    "type_label": "note",
@@ -90,6 +270,22 @@
    "url": "",
    "tags": [],
    "description": "サーバーも立てて、Slack でエージェントも返事をする。なのに、任せている仕事がゼロ。AIエージェントの回（第5回）がまだ無かった期に卒業した方から、この状態の相談を受けました。 ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "article",
+   "type_label": "記事（エージェント経営）",
+   "title": "法人向け生成AI研修の選び方｜5つの研修を目的・料金・支援内容で比較",
+   "date": "2026-11-02",
+   "url": "https://ai-agent.co.jp/articles/generative-ai-training-comparison/",
+   "tags": [
+    "AI研修",
+    "研修選び",
+    "生成AI",
+    "人材開発",
+    "比較"
+   ],
+   "description": "法人向け生成AI研修を、全社の基礎教育か担当者の実践かという目的から選ぶ方法を整理します。Schoo、Udemy Business、AVILEN、Aidemy Practice、VBCの料金と内容を公式情報で比べました。",
    "extra_links": []
   },
   {
@@ -608,6 +804,26 @@
     "バイブコーディング",
     "AIエージェント"
    ],
+   "description": "",
+   "extra_links": []
+  },
+  {
+   "type": "note",
+   "type_label": "note",
+   "title": "【数えたらヤバかった】AIに作らせた資料の見出し443枚、44.7%が同じ型だった。",
+   "date": "2026-08-26",
+   "url": "https://note.com/rsensui/n/nea30b440c84f",
+   "tags": [],
+   "description": "",
+   "extra_links": []
+  },
+  {
+   "type": "note",
+   "type_label": "note",
+   "title": "AIっぽい資料、3つ直せば消えます",
+   "date": "2026-08-26",
+   "url": "https://note.com/rsensui/n/na6113cacf611",
+   "tags": [],
    "description": "",
    "extra_links": []
   },

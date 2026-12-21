@@ -1,7 +1,27 @@
 {
- "generated": "2026-12-21T08:20:39+09:00",
- "count": 195,
+ "generated": "2026-12-22T08:20:35+09:00",
+ "count": 197,
  "items": [
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "法人受講で使うIDE（VS Code・Cursor・Orca）の決め方と契約・学習設定の確認点（全11枚）",
+   "date": "2026-12-21",
+   "url": "",
+   "tags": [],
+   "description": "11月30日、作業場のアプリについての質問が別々の会社から続けて届きました。「普段はVS Codeばかり使っている」「会社契約のCursorはどのプラン？法人契約なのに無料プランもある？」「Orca・VS Code・Cursorのどれでいくか」の3つです。事前準備の案内はCur… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
+  {
+   "type": "slack",
+   "type_label": "Slack配布",
+   "title": "ルートA・ルートCで契約するCursorのプランと指示を打つ場所（全9枚）",
+   "date": "2026-12-21",
+   "url": "",
+   "tags": [],
+   "description": "初回の講義のあと、別々のクラスから似た質問が届きました。「Cursorが無料プランで、モデルがGrokしか選べません。問題ないですか？」と「Grokの画面から、Claude Codeを開いて指示する手順を知りたい」です。どちらも、自分がどのルートで受講しているかを先に確かめると… ／ 添付: deck.pdf",
+   "extra_links": []
+  },
   {
    "type": "slack",
    "type_label": "Slack配布",
